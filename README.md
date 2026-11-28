@@ -1,11 +1,13 @@
-# Agenda Fácil — Matriz
+Vitória Beauty Studio — Agendamento Online
 
-Repositório base (template) do sistema de agendamento online desenvolvido pela **ASD - Agência de Soluções Digitais**.
+Página de agendamento e tabela de serviços desenvolvida para o Vitória Beauty Studio, com foco em atendimento prático e rápido para as clientes.
 
-## Objetivo
-Servir como ponto de partida padronizado para criar novos projetos de clientes de forma rápida e organizada, mantendo a estrutura principal intacta.
+## Serviços contemplados
 
-## Como usar este template
-1. Clique em **Use this template** > **Create a new repository**.
-2. Dê o nome do novo projeto/cliente ao repositório.
-3. Personalize os dados, cores e informações específicas do cliente.
+* Cílios (tufo, tufo tecnológico e extensão)
+* Design de sobrancelhas e micropigmentação
+* Pedicure e esmaltação/construção em gel
+
+## Estrutura
+
+* Baseado no template Agenda Fácil – Matriz e publicado via GitHub Pages.
